@@ -1,0 +1,16 @@
+@import '/vendor/filament/filament/resources/css/theme.css';
+
+@config 'tailwind.config.js';
+
+/* Custom styles */
+.fi-sidebar-nav {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.fi-header {
+    border-bottom: 2px solid #e5e7eb;
+}
+
+.fi-badge {
+    font-weight: 600;
+}
